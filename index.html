@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AugenblickbyAnna</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #faf8f5;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+header p {
+    font-size: 22px;
+    margin: 20px 0;
+}
+
+.button {
+    padding: 15px 40px;
+    background-color: #b9973e;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #9f7f2f;
+}
+
+section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 50px;
+    font-size: 36px;
+    color: #b9973e;
+}
+
+.services, .prices {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.contact {
+    text-align: center;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+footer {
+    background: #e8d8c3;
+    text-align: center;
+    padding: 30px;
+    font-size: 14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>AugenblickbyAnna</h1>
+    <p>Für einen Blick, der bleibt</p>
+    <a href="#contact" class="button">Termin buchen</a>
+</header>
+
+<section>
+    <h2>Meine Leistungen</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Wimpernverlängerung</h3>
+            <p>Perfektes Volumen & elegante Styles.</p>
+        </div>
+        <div class="card">
+            <h3>Lashlifting</h3>
+            <p>Natürlicher Schwung für strahlende Augen.</p>
+        </div>
+        <div class="card">
+            <h3>Brow Styling</h3>
+            <p>Definition & Form für deinen Look.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Preisliste</h2>
+    <div class="prices">
+        <div class="card">
+            <h3>Neumodellage</h3>
+            <p>ab 89€</p>
+        </div>
+        <div class="card">
+            <h3>Auffüllen</h3>
+            <p>ab 59€</p>
+        </div>
+        <div class="card">
+            <h3>Lashlifting</h3>
+            <p>ab 49€</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Meine Arbeit</h2>
+    <div class="gallery">
+        <img src="https://augenblickbyanna.secure.simplybook.it/uploads/augenblickbyanna/image_files/preview/b2bf2c44731ea27cd5bbaa66bcab7be1.jpg">
+        <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348">
+        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796">
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2>Kontakt</h2>
+    <form>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="E-Mail">
+        <textarea rows="5" placeholder="Nachricht"></textarea>
+        <button class="button" type="submit">Nachricht senden</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 AugenblickbyAnna | Folge mir auf Instagram
+</footer>
+
+</body>
+</html>
